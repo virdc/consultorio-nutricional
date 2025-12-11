@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.datos{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    text-align: left;
+    width: 200px;
+    height:40px;
+    margin-left: 40%;
+    margin-top:20px;
+    color: black;
+
+    
+
+
+}
+.formulario_contacto{
+    display: flex;
+    justify-content: center;
+    height: 85vh;
+    background-color:#E1CCBE;
+    align-items: center;
+    position:relative;
+
+    
+}
+.formulario{
+    display: flex;
+    justify-content: center;
+    background-color: #E1CCBE;
+    width: 30vw;
+    flex-direction: column;
+
+}
+.radio_{
+  
+    text-align: center;
+}
+.boton{
+    font-size: 20px;
+    width: 100px;
+    height:30px;
+    margin-left: 40%;
+    margin-top:20px;
+    color:#E1CCBE;
+    background-color: #f86301;
+    border-radius: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px ;
+    cursor:painter;
+    position: absolute;
+    top: 80%;
+    left: 7%;
+   
+
+}

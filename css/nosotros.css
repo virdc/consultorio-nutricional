@@ -1,0 +1,49 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.img{
+    
+    width: 100vw;
+    background-image: url(../img/istockphoto-1224769938-1024x1024.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    height: 80vh;
+
+}
+
+.contenido{
+    color:black;
+    font-size: medium;
+    background-color: rgb(255, 255, 255);
+    opacity: 0.8;
+    width: fit-content;
+    height: fit-content;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    text-align: center;
+    
+
+
+}
+
+.titulo{
+    font-size: large;
+    color: black;
+    font-family: fantasy;
+    font-weight: lighter;
+    text-align: left;
+    margin-top: 20px;
+    padding: 20px;
+    text-decoration: wavy;
+    
+}

@@ -1,0 +1,178 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cabecera{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 15vh;
+    background-color:#E1CCBE;
+    align-items: center;
+}
+
+.cont-logo{
+ height: 100%;
+ width: 40%;
+ color:white;
+ font-size:50px;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+ font-weight: bolder;
+}
+
+.cont-menu{
+    width: 40%;
+    
+}
+.menu{
+    display:  flex;
+    justify-content: space-evenly;
+    width: 100%;
+    list-style: none;
+}
+
+a{ 
+    text-decoration: rgb(0, 0, 0);
+    color: #000000;
+
+}
+.item-menu a:hover{
+    text-decoration: underline;
+    font-size: 20px;
+    color:rgb(242, 237, 236);
+    transition: 1s;
+    
+   
+}
+
+.section{
+    display: flex;
+    justify-content: center;
+    height: 80vh;
+    background-color: #E1CCBE;
+    
+}
+.contenedor{
+    width: 30vw;
+    background-image: url(../img/comida.jpg);
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+
+}
+
+.contenedor_h1{
+ height: 100%;
+ width: 20%;
+ color:white;
+ font-size:10px;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+ font-weight: bolder;
+ text-align: center;
+ 
+    
+}
+.contenedor_h2{
+    font-size: 30px;
+    width: 50vw;
+    margin-right: 25vw;
+    text-align: center;
+    color:aliceblue;
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+
+}
+
+.button{
+
+    font-size: 20px;
+    width: 200px;
+    height:50px;
+    margin-left: 40%;
+    margin-top:20px;
+    color:black;
+    background-color: #E1CCBE;
+    border-radius: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px ;
+    cursor:painter;
+    position: absolute;
+    top: 75%;
+    left: 2%;
+    border:none;
+    cursor: pointer;
+
+}
+.button:hover{
+     opacity: 0.8; 
+     transition: 1s;
+    
+}
+
+.footer{
+    height: 10vh;
+    background-color: #E1CCBE;
+    color: rgb(5, 5, 5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    
+}
+.footer a{
+    height: 30px;
+    width: 30px;
+    margin-left: 10px;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}
+.footer a img{
+    height: 25px;
+    width: 25px;
+    cursor: pointer;
+}
+.direccion {
+  font-style: normal; /* Elimina la cursiva por defecto del address */
+  padding: 10px 0;
+  max-width: 200px;
+  margin: 0;
+}
+/* Título de la empresa */
+.direccion h3 {
+  color: #333;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  text-align: left;
+}
+/* Párrafos de información */
+.direccion p {
+  color: #666;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  margin: 4px 0;
+  padding: 0;
+}
+/* Enlace de email */
+.direccion a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 0.8rem;
+  transition: color 0.2s ease;
+}
+
+.direccion a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
